@@ -1,0 +1,47 @@
+@media (max-width: 800px) {
+    
+    .responsivo {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .menu {
+      flex-wrap: wrap;
+      justify-content: center;
+      padding-block: 10px 4px;
+    }
+
+    .cards {
+      flex-wrap: wrap;
+      object-fit: cover;
+    }
+
+    .empresa {
+
+      gap: 16px;
+
+      img {
+        width: 100%;
+      }
+
+      p {
+        width: 100%;
+      }
+    }
+
+    form {
+        width: 100%;
+    }
+
+    
+    .contato {
+
+        .contact-form {
+            width: 100%;
+        }
+        
+        .field {
+            width: 100%;
+        }
+    }
+}

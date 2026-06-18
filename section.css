@@ -1,0 +1,68 @@
+.about {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-block: 24px;
+
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  background-color: black;
+  padding-bottom: 20px;
+
+  img {
+    width: 180px;
+  }
+
+  p {
+    text-align: center;
+  }
+}
+
+.empresa {
+  display: flex;
+  justify-content: space-between;
+  padding-block: 20px;
+  background-color: #00272d;
+  color: var(--color-text);
+
+  p {
+    width: 60%;
+  }
+
+  img {
+    width: 30%;
+  }
+}
+
+.box-text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact-form {
+  width: 50%;
+}
+
+.contato {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding-block: 20px;
+
+  .field {
+    width: 47%;
+  }
+
+  .message {
+    width: 100%;
+  }
+
+}
